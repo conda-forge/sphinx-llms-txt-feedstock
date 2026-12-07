@@ -1,13 +1,13 @@
 {% set name = "sphinx-llms-txt" %}
-{% set version = "0.7.1" %}
+{% set version = "0.8.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/sphinx_llms_txt-{{ version }}.tar.gz
-  sha256: b5cefec19d3fd56670aa4a28917d17d32b22c61a9feadbab8564ad11e932f5c0
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/sphinx_llms_txt-{{ version }}.tar.gz
+  sha256: 566abb74806e4f97d7d2648a16f94c87ab8847bbdff9f769ed89a9d993fcdadd
 
 build:
   noarch: python
